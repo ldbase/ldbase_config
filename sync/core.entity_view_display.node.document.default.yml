@@ -259,6 +259,16 @@ third_party_settings:
                 entity: layout_builder.entity
             weight: 22
             additional: {  }
+          3e570be2-f71c-4d96-84bf-c522bc76c329:
+            uuid: 3e570be2-f71c-4d96-84bf-c522bc76c329
+            region: content
+            configuration:
+              id: 'extra_field_block:node:document:links'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+            weight: 23
+            additional: {  }
         third_party_settings: {  }
       -
         layout_id: layout_onecol
