@@ -93,7 +93,6 @@ elements: |-
         '#type': managed_file
         '#title': 'Dataset Version Upload'
         '#description': 'Upload your dataset here. We recommend storing your data in a non-proprietary format (e.g., .dat or .csv file). If you use relational databases, consider storing your data on LDbase as flat files or in a file format that is widely available (e.g., MS Access), as this makes it easier for others to reuse your data.  If you update your dataset in the future, remember you can change your file here on this screen through editing and versioning.'
-        '#max_filesize': '10'
         '#file_extensions': 'dat csv xls xlsx xlsm sav sas7bdat json dta jmp rdata rda mtw mtj txt pzf pzfx mat fmp12 bak adp adn accdb laccdb accdw accdc accda accdr accdt mdb mda mdw mdf mde accde mam mad maq mar mat maf'
       dataset_version_id:
         '#type': hidden
