@@ -17,7 +17,7 @@ template: false
 archive: false
 id: account_creation_step_1
 title: 'Create New Account'
-description: 'A form to gather information regarding the new user and ascertain if there are existing records.'
+description: '<p>A form to gather information regarding the new user and ascertain if there are existing records.</p>'
 categories:
   - 'LDbase Create/Update Forms'
 elements: |-
@@ -146,6 +146,7 @@ settings:
   form_access_denied_message: ''
   form_access_denied_attributes: {  }
   form_file_limit: ''
+  form_file_limit_message: ''
   form_attributes: {  }
   form_method: ''
   form_action: ''
