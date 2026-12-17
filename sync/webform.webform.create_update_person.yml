@@ -190,7 +190,7 @@ elements: |-
     '#selection_settings':
       target_bundles:
         organization: organization
-      auto_create: 1
+      auto_create: true
       auto_create_bundle: organization
   areas_of_expertise:
     '#type': entity_autocomplete
@@ -428,7 +428,7 @@ handlers:
     weight: 0
     settings:
       format: yaml
-      submission: false
+      submission: true
   ldbase_person:
     id: person_from_webform
     handler_id: ldbase_person
