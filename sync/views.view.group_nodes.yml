@@ -676,7 +676,7 @@ display:
           admin_label: ''
           entity_type: group_content
           entity_field: gid
-          plugin_id: numeric
+          plugin_id: group_id
           default_action: 'access denied'
           exception:
             value: all
